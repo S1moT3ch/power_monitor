@@ -6,7 +6,7 @@
   "crons": [
     {
       "path": "/api/cron/check-heartbeat",
-      "schedule": "* * * * *"
+      "schedule": "0 0 * * *"
     }
   ]
 }
